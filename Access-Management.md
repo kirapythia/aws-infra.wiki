@@ -1,6 +1,4 @@
-# Access Management
-
-## Enforcing Multi-Factor Authentication
+# Enforcing Multi-Factor Authentication
 
 The environment is setup to require the use of an MFA device for all IAM users. This requirement is applied to promote security as reliable user access is critical to the environment's maintainability.
 
@@ -9,11 +7,11 @@ The enforcing policy in use is the one taken directly from the official
 
 To read more about Multi-factor authentication as concept, please refer to [Wikipedia article](https://en.wikipedia.org/wiki/Multi-factor_authentication).
 
-## Adding new users
+# Adding new users
 
 There are two distinct phases in enabling new users to access the environment as described below.
 
-### 1. Creating the IAM user
+## 1. Creating the IAM user
 
 These steps are to be done by an existing administrator user who wants to create the new user account.
 
@@ -33,7 +31,7 @@ These steps are to be done by an existing administrator user who wants to create
        - **Do not** put user name and password into same email
        - **Do** remember to send the password as well
 
-### 2. First login and setting up MFA device
+## 2. First login and setting up MFA device
 
 This section has been written from the perspective of the new user who has received the aforementioned emails.
 
